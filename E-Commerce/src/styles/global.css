@@ -1,0 +1,137 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap");
+
+:root {
+  --cream: #faf7f4;
+  --warm-white: #f5f0eb;
+  --blush: #e8c4b8;
+  --rose: #c4736a;
+  --deep-rose: #9e4a3e;
+  --sand: #d4bfaa;
+  --taupe: #8a7567;
+  --charcoal: #2a2320;
+  --text-muted: #7a6e68;
+
+  --font-display: "Cormorant Garamond", serif;
+  --font-body: "DM Sans", sans-serif;
+
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 20px;
+  --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--cream);
+  color: var(--charcoal);
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font-body);
+  border: none;
+  background: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Shared section styles */
+.section-title-block {
+  text-align: center;
+  padding: 60px 24px 8px;
+}
+
+.section-eyebrow {
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--rose);
+  margin-bottom: 10px;
+}
+
+.section-heading {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 300;
+  color: var(--charcoal);
+  letter-spacing: 0.01em;
+}
+
+/* Bestsellers row */
+.bestsellers-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  padding: 32px 48px 72px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+@media (max-width: 1024px) {
+  .bestsellers-row {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 32px 24px 60px;
+  }
+}
+
+@media (max-width: 640px) {
+  .bestsellers-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    padding: 20px 16px 48px;
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--warm-white);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--sand);
+  border-radius: 99px;
+}
+
+#lp-trigger,
+#lp-chat {
+  position: fixed !important;
+  z-index: 2147483647 !important; /* max möjliga z-index värde */
+  isolation: isolate;
+}

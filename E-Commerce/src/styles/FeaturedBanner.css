@@ -1,0 +1,143 @@
+.featured-banner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 1400px;
+  margin: 72px auto;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--charcoal);
+  min-height: 480px;
+}
+
+/* Image panel */
+.banner-image-panel {
+  position: relative;
+  background: linear-gradient(135deg, #3d2e28 0%, #5a3d34 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-img-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  color: rgba(255,255,255,0.3);
+}
+
+.banner-img-placeholder span {
+  font-size: 12px;
+  letter-spacing: 0.06em;
+}
+
+.banner-image-label {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  font-size: 10px;
+  color: rgba(255,255,255,0.3);
+  letter-spacing: 0.06em;
+  line-height: 1.6;
+}
+
+/* Content */
+.banner-content {
+  padding: 64px 56px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+
+.banner-eyebrow {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--blush);
+}
+
+.banner-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  font-weight: 300;
+  color: white;
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+}
+
+.banner-title em {
+  font-style: italic;
+  color: var(--blush);
+}
+
+.banner-body {
+  font-size: 14px;
+  color: rgba(255,255,255,0.65);
+  line-height: 1.75;
+  max-width: 400px;
+}
+
+.banner-features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.banner-features li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: rgba(255,255,255,0.8);
+}
+
+.feature-check {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: rgba(196, 115, 106, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  color: var(--blush);
+  flex-shrink: 0;
+}
+
+.banner-cta {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.banner-price-hint {
+  font-size: 13px;
+  color: rgba(255,255,255,0.5);
+}
+
+@media (max-width: 900px) {
+  .featured-banner {
+    grid-template-columns: 1fr;
+    margin: 48px 24px;
+    border-radius: var(--radius-md);
+  }
+
+  .banner-image-panel {
+    min-height: 240px;
+  }
+
+  .banner-content {
+    padding: 40px 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  .banner-content {
+    padding: 32px 24px;
+  }
+}
